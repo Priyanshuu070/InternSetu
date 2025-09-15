@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-collaboration",
+      "description": "Students collaborating over laptops in a modern workspace.",
+      "imageUrl": "https://picsum.photos/seed/hero/1200/800",
+      "imageHint": "students collaboration"
+    }
+  ]
+}
